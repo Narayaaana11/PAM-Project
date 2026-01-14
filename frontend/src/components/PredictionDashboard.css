@@ -1,0 +1,351 @@
+.dashboard-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.dashboard-content {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-title {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+/* Main Prediction Card */
+.prediction-card {
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  margin-bottom: 30px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.prediction-card.pam-detected {
+  background: linear-gradient(135deg, #ff6b6b 0%, #c92a2a 100%);
+  color: white;
+}
+
+.prediction-card.no-pam {
+  background: linear-gradient(135deg, #51cf66 0%, #2f9e44 100%);
+  color: white;
+}
+
+.prediction-icon {
+  font-size: 5rem;
+  margin-bottom: 20px;
+}
+
+.prediction-label {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.confidence-section {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.confidence-label {
+  font-size: 1rem;
+  opacity: 0.9;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.confidence-value {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.confidence-bar {
+  height: 20px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.confidence-fill {
+  height: 100%;
+  background: white;
+  border-radius: 10px;
+  transition: width 1s ease;
+}
+
+/* Probability Breakdown */
+.probability-section {
+  margin-bottom: 30px;
+}
+
+.probability-section h4 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.probability-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.probability-item {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.probability-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.probability-icon {
+  font-size: 1.5rem;
+}
+
+.probability-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.probability-value {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.probability-item:first-child .probability-value {
+  color: #c92a2a;
+}
+
+.probability-item:last-child .probability-value {
+  color: #2f9e44;
+}
+
+.probability-bar {
+  height: 10px;
+  background: #dee2e6;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.probability-fill {
+  height: 100%;
+  border-radius: 5px;
+  transition: width 1s ease;
+}
+
+.probability-fill.danger {
+  background: #c92a2a;
+}
+
+.probability-fill.safe {
+  background: #2f9e44;
+}
+
+/* Model Information */
+.model-info-section {
+  margin-bottom: 30px;
+}
+
+.model-info-section h4 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.info-label {
+  font-size: 0.95rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.info-value {
+  font-size: 1rem;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Recommendations */
+.recommendation-section {
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.recommendation-section.urgent {
+  background: #ffe3e3;
+  border: 2px solid #ff6b6b;
+}
+
+.recommendation-section.normal {
+  background: #e7f5ff;
+  border: 2px solid #339af0;
+}
+
+.recommendation-section h4 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.recommendation-section.urgent h4 {
+  color: #c92a2a;
+}
+
+.recommendation-section.normal h4 {
+  color: #1864ab;
+}
+
+.recommendation-content p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.recommendation-content ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.recommendation-content li {
+  margin-bottom: 8px;
+  color: #333;
+  line-height: 1.5;
+}
+
+.warning-box {
+  background: #ff6b6b;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.info-box {
+  background: #339af0;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+/* Disclaimer */
+.disclaimer-box {
+  background: #fff3cd;
+  border: 2px solid #ffc107;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.disclaimer-box h5 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #856404;
+  margin-bottom: 10px;
+}
+
+.disclaimer-box p {
+  font-size: 0.95rem;
+  color: #856404;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Actions */
+.dashboard-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.print-button,
+.reset-button {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.print-button {
+  background: #495057;
+  color: white;
+}
+
+.print-button:hover {
+  background: #343a40;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.reset-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.reset-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+@media print {
+  .dashboard-actions {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-content {
+    padding: 25px;
+  }
+
+  .probability-grid,
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-actions {
+    flex-direction: column;
+  }
+
+  .print-button,
+  .reset-button {
+    width: 100%;
+  }
+}
